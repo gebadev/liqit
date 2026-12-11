@@ -1,6 +1,6 @@
 # Liqit
 
-A simple game engine for Python, inspired by [PICO-8](https://www.lexaloffle.com/pico-8.php) and [Pyxel](https://github.com/kitao/pyxel), with an even smaller set of features.
+A minimal game engine for Python, inspired by [PICO-8](https://www.lexaloffle.com/pico-8.php) and [Pyxel](https://github.com/kitao/pyxel), with an even smaller set of features.
 
 ## Requirements
 
@@ -53,14 +53,14 @@ uv run main.py
 
 ### Basics
 
-| Item        | Details                                                     |
-| ----------- | ----------------------------------------------------------- |
-| Screen size | 128 x 128 pixels (scaled up by a whole number)              |
-| Coordinates | Origin (0, 0) is the top left; x grows right, y grows down  |
-| Colors      | A fixed palette of 8 colors                                 |
-| Input       | Arrow keys and the Z / X buttons (keyboard only)            |
-| Frame rate  | 30 FPS                                                      |
-| Drawing     | Dots, rectangles, circles and text                          |
+| Item        | Details                                                    |
+| ----------- | ---------------------------------------------------------- |
+| Screen size | 128 x 128 pixels (scaled up by a whole number)             |
+| Coordinates | Origin (0, 0) is the top left; x grows right, y grows down |
+| Colors      | A fixed palette of 8 colors                                |
+| Input       | Arrow keys and the Z / X buttons (keyboard only)           |
+| Frame rate  | 30 FPS                                                     |
+| Drawing     | Dots, rectangles, circles and text                         |
 
 ### Color palette
 
@@ -103,21 +103,21 @@ Give the object you pass to `run()` the following methods. Do your setup in `__i
 
 ### Constants
 
-| Constant    | Details                       |
-| ----------- | ----------------------------- |
-| `W` / `H`   | Screen width / height (128)   |
-| `BTN_LEFT`  | Left arrow key                |
-| `BTN_RIGHT` | Right arrow key               |
-| `BTN_UP`    | Up arrow key                  |
-| `BTN_DOWN`  | Down arrow key                |
-| `BTN_Z`     | Z key                         |
-| `BTN_X`     | X key                         |
+| Constant    | Details                     |
+| ----------- | --------------------------- |
+| `W` / `H`   | Screen width / height (128) |
+| `BTN_LEFT`  | Left arrow key              |
+| `BTN_RIGHT` | Right arrow key             |
+| `BTN_UP`    | Up arrow key                |
+| `BTN_DOWN`  | Down arrow key              |
+| `BTN_Z`     | Z key                       |
+| `BTN_X`     | X key                       |
 
 ## Dependencies
 
-| Library                                   | Used for                                     | License      |
-| ----------------------------------------- | -------------------------------------------- | ------------ |
-| [pyglet](https://pyglet.org/) (>=2.1, <3) | Window, input, screen output                 | BSD-3-Clause |
+| Library                                   | Used for                     | License      |
+| ----------------------------------------- | ---------------------------- | ------------ |
+| [pyglet](https://pyglet.org/) (>=2.1, <3) | Window, input, screen output | BSD-3-Clause |
 
 ## Development setup
 

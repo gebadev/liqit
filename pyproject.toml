@@ -1,7 +1,7 @@
 [project]
 name = "liqit"
 version = "0.1.0"
-description = "A simple game engine for Python, inspired by PICO-8 and Pyxel"
+description = "A minimal game engine for Python, inspired by PICO-8 and Pyxel"
 readme = "README.md"
 authors = [
     { name = "gebadev" }
@@ -12,7 +12,7 @@ dependencies = [
 ]
 license = "MIT"
 license-files = ["LICENSE"]
-keywords = ["game", "game-engine", "retro", "pixel", "fantasy-console", "pyglet"]
+keywords = ["game-development", "game-engine", "gamedev", "retro"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",

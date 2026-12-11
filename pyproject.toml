@@ -1,0 +1,38 @@
+[project]
+name = "liqit"
+version = "0.1.0"
+description = "A simple game engine for Python, inspired by PICO-8 and Pyxel"
+readme = "README.md"
+authors = [
+    { name = "gebadev" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pyglet>=2.1,<3",
+]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["game", "game-engine", "retro", "pixel", "fantasy-console", "pyglet"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Games/Entertainment",
+    "Topic :: Multimedia :: Graphics",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/gebadev/liqit"
+Repository = "https://github.com/gebadev/liqit"
+Issues = "https://github.com/gebadev/liqit/issues"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
